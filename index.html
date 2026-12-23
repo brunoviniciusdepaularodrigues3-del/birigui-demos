@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Estrutura digital para negócios locais — Birigui/SP</title>
-<meta name="description" content="Sites sob medida, automação e sistemas para negócios locais de Birigui. Domínio no seu nome, página rápida no celular, conversa direto no WhatsApp.">
+<title>Estrutura local — presença, infraestrutura e automação · Birigui/SP</title>
+<meta name="description" content="Sites sob medida, sistemas, automações e servidores preparados para manter o negócio rodando. Domínio no seu nome, arquitetura enxuta, acompanhamento técnico. Birigui/SP.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0A0B0E">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#0A0B0E;
@@ -20,7 +20,8 @@
   --texto:#F4F4F5;
   --suave:#9CA3AF;
   --acento:#C8A96E;
-  --max:1120px;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  --max:1180px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -34,17 +35,17 @@ h1,h2,h3,.marca{font-family:'Syne',system-ui,sans-serif;font-weight:700;letter-s
 p{margin:0}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-section{padding:96px 0;border-top:1px solid var(--linha)}
-.rotulo{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acento);font-weight:500}
-.sec-tit{font-size:clamp(1.55rem,3.4vw,2.3rem);line-height:1.15;margin:18px 0 14px}
-.sec-sub{color:var(--suave);max-width:56ch;font-size:1.02rem}
+section{padding:88px 0;border-top:1px solid var(--linha)}
+.rotulo{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--acento);font-weight:500}
+.sec-tit{font-size:clamp(1.55rem,3.4vw,2.35rem);line-height:1.14;margin:16px 0 14px;max-width:22ch}
+.sec-sub{color:var(--suave);max-width:58ch;font-size:1.02rem}
 
 /* topo */
-header{position:sticky;top:0;z-index:20;background:rgba(10,11,14,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--linha)}
+header{position:sticky;top:0;z-index:20;background:rgba(10,11,14,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--linha)}
 .topo{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:var(--max);margin:0 auto;padding:0 24px}
-.marca{display:flex;align-items:center;gap:10px;font-size:.98rem;letter-spacing:-.01em}
-.simbolo{width:22px;height:22px;border:1px solid var(--acento);display:grid;place-items:center;font-family:'Syne',sans-serif;font-size:.7rem;color:var(--acento)}
-.nav{display:none;gap:28px;font-size:.9rem;color:var(--suave)}
+.marca{display:flex;align-items:center;gap:11px;font-size:.98rem;letter-spacing:-.01em}
+.sim{color:var(--texto);flex:none;display:block}
+.nav{display:none;gap:26px;font-size:.89rem;color:var(--suave)}
 .nav a:hover{color:var(--texto)}
 .topo .btn{display:none}
 
@@ -55,85 +56,237 @@ header{position:sticky;top:0;z-index:20;background:rgba(10,11,14,.86);backdrop-f
 .btn-ghost:hover{border-color:var(--acento);color:var(--acento);opacity:1}
 
 /* hero */
-.hero{padding:72px 0 80px;border-top:0}
-.hero h1{font-size:clamp(2rem,6.2vw,3.5rem);line-height:1.06;max-width:19ch}
+.hero{padding:64px 0 72px;border-top:0}
+.hero-grid{display:grid;gap:48px}
+.hero h1{font-size:clamp(1.95rem,6vw,3.4rem);line-height:1.06;max-width:19ch}
 .hero .linha-acento{color:var(--acento)}
-.hero p{color:var(--suave);font-size:1.06rem;max-width:52ch;margin-top:22px}
-.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.hero .prova{margin-top:44px;padding-top:22px;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:14px 28px;font-size:.86rem;color:var(--suave)}
+.hero .sub{color:var(--suave);font-size:1.04rem;max-width:52ch;margin-top:22px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .prova{margin-top:38px;padding-top:20px;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:12px 26px;font-size:.85rem;color:var(--suave)}
 .hero .prova b{color:var(--texto);font-weight:500}
-.fio{position:absolute;inset:0;pointer-events:none;opacity:.55}
-.hero-in{position:relative}
+
+/* painel de arquitetura */
+.painel{border:1px solid var(--linha);background:var(--bg2);padding:20px}
+.prancha{margin:18px 0 6px;border:1px solid var(--linha);background:#0D0F13;padding:10px}
+.prancha svg{display:block;width:100%;height:auto}
+.painel-topo{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:#6B7280;padding-bottom:16px;border-bottom:1px solid var(--linha)}
+.painel-topo span:last-child{color:var(--acento)}
+.camadas{position:relative;display:flex;flex-direction:column;gap:0;margin-top:16px}
+.camada{position:relative;padding:16px 16px 16px 0}
+.camada + .camada{border-top:1px solid var(--linha)}
+.camada-linha{display:flex;align-items:baseline;gap:12px}
+.camada-num{font-family:var(--mono);font-size:.68rem;color:var(--acento);letter-spacing:.08em;flex:none}
+.camada-nome{font-family:'Syne',sans-serif;font-size:.95rem;font-weight:600;letter-spacing:-.01em}
+.camada-itens{margin:8px 0 0 26px;font-family:var(--mono);font-size:.7rem;color:var(--suave);letter-spacing:.02em;line-height:1.75}
+.camada-itens span{white-space:nowrap}
+.camada-itens span{display:inline-block}
+.camada-itens span + span:before{content:"·";margin:0 6px;color:rgba(255,255,255,.22)}
+.painel-rodape{margin-top:18px;padding-top:14px;border-top:1px solid var(--linha);font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:#6B7280}
+
+/* anatomia */
+.anatomia{display:grid;gap:28px;margin-top:40px}
+.anatomia-arte{border:1px solid var(--linha);background:var(--bg2);display:grid;place-items:center;padding:28px}
+.anatomia-arte svg{width:min(220px,60vw);height:auto}
+.anatomia-legend{list-style:none;margin:0;padding:0;display:grid;gap:1px;background:var(--linha);border:1px solid var(--linha)}
+.anatomia-legend li{background:var(--bg);padding:20px 22px;display:flex;gap:16px;align-items:baseline}
+.anatomia-legend b{font-family:var(--mono);font-size:.68rem;color:var(--acento);letter-spacing:.08em;flex:none}
+.anatomia-legend span{font-size:.94rem;color:var(--suave)}
+.anatomia-legend i{font-style:normal;color:var(--texto);font-weight:500;display:block;margin-bottom:3px}
+
+/* infraestrutura */
+.infra-lista{display:grid;gap:1px;margin-top:42px;background:var(--linha);border:1px solid var(--linha)}
+.infra-item{background:var(--bg);padding:26px 24px}
+.infra-item h3{font-size:1rem;margin-bottom:9px;display:flex;gap:10px;align-items:baseline}
+.infra-item h3:before{content:attr(data-n);font-family:var(--mono);font-size:.68rem;color:var(--acento);font-weight:400}
+.infra-item p{color:var(--suave);font-size:.94rem}
 
 /* solucoes */
-.cards{display:grid;gap:16px;margin-top:44px}
-.card{border:1px solid var(--linha);background:var(--bg2);padding:30px 26px;display:flex;flex-direction:column;gap:14px}
-.card .num{font-family:'Syne',sans-serif;font-size:.78rem;color:var(--acento);letter-spacing:.08em}
-.card h3{font-size:1.16rem;line-height:1.25}
-.card p{color:var(--suave);font-size:.96rem}
-.card ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.9rem;color:var(--suave)}
-.card li{padding-left:16px;position:relative}
-.card li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border:1px solid var(--acento);transform:rotate(45deg)}
-.espaco-livre{margin-top:16px;border:1px dashed var(--linha-forte);padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--suave);font-size:.92rem}
-.espaco-livre b{color:var(--texto);font-weight:500}
+.cards{display:grid;gap:16px;margin-top:42px}
+.card{border:1px solid var(--linha);background:var(--bg2);padding:28px 24px;display:flex;flex-direction:column;gap:13px}
+.card .num{font-family:var(--mono);font-size:.68rem;color:var(--acento);letter-spacing:.1em}
+.card h3{font-size:1.12rem;line-height:1.25}
+.card p{color:var(--suave);font-size:.94rem}
+.card ul{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:.89rem;color:var(--suave)}
+.card li{padding-left:15px;position:relative}
+.card li:before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;border:1px solid var(--acento);transform:rotate(45deg)}
+.faixa-expansao{margin-top:16px;border:1px dashed var(--linha-forte);padding:22px 24px;display:flex;flex-direction:column;gap:14px;color:var(--suave);font-size:.92rem}
+.faixa-expansao b{color:var(--texto);font-weight:500}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.slots span{font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--linha);padding:7px 11px;color:#6B7280}
 
-/* confianca */
-.conf{display:grid;gap:1px;margin-top:44px;background:var(--linha);border:1px solid var(--linha)}
-.conf div{background:var(--bg);padding:26px 24px}
-.conf h3{font-size:1rem;margin-bottom:8px}
-.conf p{color:var(--suave);font-size:.93rem}
-
-/* cta final */
-.fechar{text-align:left}
-.fechar h2{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.1;max-width:24ch}
-.fechar p{color:var(--suave);max-width:48ch;margin:18px 0 30px}
+/* contato */
+.contato-grid{display:grid;gap:36px;margin-top:8px}
+.passos{display:flex;flex-direction:column;gap:1px;background:var(--linha);border:1px solid var(--linha);margin-top:26px}
+.passo{background:var(--bg2);padding:22px 22px;display:flex;gap:16px;align-items:baseline}
+.passo b{font-family:var(--mono);font-size:.68rem;color:var(--acento);letter-spacing:.08em;flex:none}
+.passo span{font-size:.95rem;color:var(--suave)}
+.passo span i{font-style:normal;color:var(--texto);font-weight:500;display:block;margin-bottom:2px}
 
 /* rodape */
-footer{border-top:1px solid var(--linha);padding:34px 0 60px;color:var(--suave);font-size:.84rem}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer{border-top:1px solid var(--linha);padding:30px 0 56px;color:#6B7280;font-size:.83rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 
 @media(min-width:820px){
   .nav{display:flex}
   .topo .btn{display:inline-flex;padding:10px 18px;font-size:.86rem}
-  section{padding:120px 0}
-  .hero{padding:120px 0 110px}
-  .hero-in{max-width:820px}
+  section{padding:112px 0}
+  .hero{padding:104px 0 96px}
+  .hero-grid{grid-template-columns:1.12fr .88fr;gap:56px;align-items:start}
+  .infra-lista{grid-template-columns:repeat(3,1fr)}
   .cards{grid-template-columns:repeat(3,1fr);gap:20px}
-  .conf{grid-template-columns:repeat(3,1fr)}
+  .contato-grid{grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .anatomia{grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+  .contato-grid .passos{margin-top:0}
 }
-.secao-nota{font-size:.82rem;color:#6B7280;margin-top:22px}
+@media(max-width:819px){
+  .camada-itens{margin-left:0}
+}
 </style>
 </head>
 <body>
 
 <header>
   <div class="topo">
-    <a class="marca" href="#topo"><span class="simbolo">EF</span> Estrutura local</a>
+    <a class="marca" href="#topo"><svg class="sim" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M8 52H56M20 12V52M20 24H44M20 38H36M44 24L56 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square"/><circle cx="56" cy="12" r="3.5" fill="#C8A96E"/></svg> Estrutura local</a>
     <nav class="nav">
+      <a href="#simbolo">Símbolo</a>
+      <a href="#infraestrutura">Infraestrutura</a>
       <a href="#solucoes">O que fazemos</a>
-      <a href="#confianca">Como trabalhamos</a>
       <a href="#contato">Contato</a>
     </nav>
-    <a class="btn btn-ghost" href="https://wa.me/MEU_WHATSAPP?text=Ol%C3%A1!%20Vim%20pelo%20site.">WhatsApp</a>
+    <a class="btn btn-ghost" href="https://wa.me/SEU_WHATSAPP_AQUI?text=Ol%C3%A1!%20Vim%20pelo%20site.">WhatsApp</a>
   </div>
 </header>
 
 <main id="topo">
 
   <section class="hero">
-    <div class="wrap">
-      <div class="hero-in">
+    <div class="wrap hero-grid">
+      <div>
         <span class="rotulo">Birigui e região</span>
         <h1>Seu negócio é bom de verdade. <span class="linha-acento">No Google, ele ainda não parece.</span></h1>
-        <p>Quando alguém procura o que você faz, o que aparece é uma página lenta, um perfil sem informação ou nada. A gente monta a estrutura que resolve isso: um site rápido no celular, no seu nome, com o botão de conversa na frente.</p>
+        <p class="sub">Desenhamos a marca, a página e a infraestrutura por trás dela: identidade com intenção simbólica, site rápido no celular, automações e servidores preparados para manter o negócio rodando.</p>
         <div class="acoes">
-          <a class="btn" href="https://wa.me/MEU_WHATSAPP?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conversar.">Conversar no WhatsApp</a>
-          <a class="btn btn-ghost" href="#solucoes">Ver o que fazemos</a>
+          <a class="btn" href="https://wa.me/SEU_WHATSAPP_AQUI?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conversar.">Conversar no WhatsApp</a>
+          <a class="btn btn-ghost" href="#infraestrutura">Ver a infraestrutura</a>
         </div>
         <div class="prova">
           <span><b>Domínio no seu nome</b></span>
-          <span><b>Página leve</b>, abre em segundos no 4G</span>
+          <span><b>Arquitetura enxuta</b>, sem plugin que quebra</span>
           <span><b>Você mantém o controle</b> de tudo</span>
+        </div>
+      </div>
+
+      <aside class="painel" aria-label="Prancha de estudo do símbolo e camadas da operação">
+        <div class="painel-topo">
+          <span>Prancha 01 · símbolo</span>
+          <span>estudo geométrico</span>
+        </div>
+
+        <div class="prancha">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Símbolo Estrutura local sobre grade de construção">
+            <g stroke="rgba(255,255,255,.06)" stroke-width="1">
+              <path d="M0 40H200M0 80H200M0 120H200M0 160H200"/>
+              <path d="M40 0V200M80 0V200M120 0V200M160 0V200"/>
+            </g>
+            <g stroke="rgba(255,255,255,.16)" stroke-width="1" stroke-dasharray="2 4">
+              <path d="M25 162.5H175"/>
+              <path d="M62.5 37.5V162.5"/>
+            </g>
+            <g fill="none" stroke="#F4F4F5" stroke-width="12.5" stroke-linecap="square">
+              <path d="M25 162.5H175"/>
+              <path d="M62.5 37.5V162.5"/>
+              <path d="M62.5 75H137.5"/>
+              <path d="M62.5 118.75H112.5"/>
+              <path d="M137.5 75L175 37.5"/>
+            </g>
+            <circle cx="175" cy="37.5" r="10.5" fill="#C8A96E"/>
+            <g font-family="'JetBrains Mono',monospace" font-size="9" fill="#C8A96E">
+              <text x="4" y="176">01</text>
+              <text x="42" y="30">02</text>
+              <text x="145" y="24">03</text>
+              <text x="180" y="72">04</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="camadas">
+          <div class="camada">
+            <div class="camada-linha">
+              <span class="camada-num">01</span>
+              <span class="camada-nome">Simbologia &amp; Marca</span>
+            </div>
+            <div class="camada-itens"><span>Logotipos autorais</span><span>PNL aplicada</span><span>Unicidade</span></div>
+          </div>
+          <div class="camada">
+            <div class="camada-linha">
+              <span class="camada-num">02</span>
+              <span class="camada-nome">Borda &amp; Presença</span>
+            </div>
+            <div class="camada-itens"><span>Páginas rápidas</span><span>HTTPS</span><span>Domínio do cliente</span></div>
+          </div>
+          <div class="camada">
+            <div class="camada-linha">
+              <span class="camada-num">03</span>
+              <span class="camada-nome">Servidores &amp; Operação</span>
+            </div>
+            <div class="camada-itens"><span>Servidores próprios e nuvem</span><span>APIs</span><span>Automação e backup</span></div>
+          </div>
+        </div>
+
+        <div class="painel-rodape">Entrega sob medida · sem plataforma de terceiro</div>
+      </aside>
+    </div>
+  </section>
+
+
+  <section id="simbolo">
+    <div class="wrap">
+      <span class="rotulo">Anatomia do símbolo</span>
+      <h2 class="sec-tit">Cada traço do nosso logo tem uma razão.</h2>
+      <p class="sec-sub">É assim que nascem as marcas que desenhamos: nenhuma linha é enfeite. O nosso próprio símbolo segue o mesmo método.</p>
+
+      <div class="anatomia">
+        <div class="anatomia-arte">
+          <svg viewBox="0 0 64 64" role="img" aria-label="Símbolo Estrutura local ampliado">
+            <g fill="none" stroke="#F4F4F5" stroke-width="4" stroke-linecap="square">
+              <path d="M8 52H56"/>
+              <path d="M20 12V52"/>
+              <path d="M20 24H44"/>
+              <path d="M20 38H36"/>
+              <path d="M44 24L56 12"/>
+            </g>
+            <circle cx="56" cy="12" r="3.5" fill="#C8A96E"/>
+          </svg>
+        </div>
+        <ol class="anatomia-legend">
+          <li><b>01</b><span><i>Base contínua</i>Chão firme. Ancoragem local — a presença territorial que um site fora do ar não dá.</span></li>
+          <li><b>02</b><span><i>Eixo em camadas</i>Ordem lógica. Lê como o L e como uma pilha de servidores: alguém está no comando.</span></li>
+          <li><b>03</b><span><i>Camadas ascendentes</i>O trabalho cresce em degraus, do primeiro site ao sistema que roda sozinho.</span></li>
+          <li><b>04</b><span><i>Vértice dourado</i>Ponto focal único. O olho bate aqui primeiro: valor e direção de crescimento.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="infraestrutura">
+    <div class="wrap">
+      <span class="rotulo">Infraestrutura</span>
+      <h2 class="sec-tit">Não é só uma página solta. Existe estrutura por trás.</h2>
+      <p class="sec-sub">Cada projeto nasce com servidor, segurança e backup definidos. A escolha de onde roda depende do porte da operação, e é sempre explicada antes de qualquer cobrança.</p>
+
+      <div class="infra-lista">
+        <div class="infra-item">
+          <h3 data-n="01">Servidores &amp; hospedagem gerenciada</h3>
+          <p>Páginas e catálogos em distribuição global, para abrir rápido em qualquer conexão. Sistemas, automações e rotinas rodam em servidores dedicados e em nuvem, na medida do que a operação precisa.</p>
+        </div>
+        <div class="infra-item">
+          <h3 data-n="02">Segurança &amp; continuidade</h3>
+          <p>HTTPS automático, arquitetura enxuta com menos pontos de falha, backup das rotinas e acompanhamento técnico. O objetivo é alta disponibilidade, não promessa de milagre.</p>
+        </div>
+        <div class="infra-item">
+          <h3 data-n="03">Autonomia do cliente</h3>
+          <p>O domínio fica no nome da empresa. Os ativos são entregues de forma transparente, com o acesso que é seu, do começo ao fim.</p>
         </div>
       </div>
     </div>
@@ -142,80 +295,76 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
   <section id="solucoes">
     <div class="wrap">
       <span class="rotulo">O que fazemos</span>
-      <h2 class="sec-tit">Três frentes, e cada uma resolve um pedaço diferente.</h2>
-      <p class="sec-sub">Começamos pelo que dá retorno mais rápido e crescemos conforme o negócio pede.</p>
+      <h2 class="sec-tit">Três frentes: a marca, a página e a máquina por trás.</h2>
+      <p class="sec-sub">Começamos pelo que dá retorno mais rápido e ampliamos conforme o negócio pede.</p>
 
       <div class="cards">
         <article class="card">
           <span class="num">01</span>
-          <h3>Presença e páginas sob medida</h3>
-          <p>Uma página com a cara do seu negócio, feita para quem chega pelo celular e decide em poucos segundos.</p>
+          <h3>Logotipos &amp; simbologia (PNL)</h3>
+          <p>Marcas desenhadas traço a traço, com uma intenção simbólica em cada linha, ângulo e espaço negativo. Sem banco de ícones, sem cópia.</p>
           <ul>
-            <li>Identidade própria, sem cara de modelo pronto</li>
-            <li>Abre rápido no celular</li>
-            <li>Domínio no nome do seu negócio</li>
-            <li>Botão de WhatsApp no lugar certo</li>
+            <li>Posicionamento e leitura simbólica da marca</li>
+            <li>Geometria autoral, sem clichê de mercado</li>
+            <li>Manual de aplicação e arquivos vetoriais</li>
           </ul>
         </article>
 
         <article class="card">
           <span class="num">02</span>
-          <h3>Automação e captação inteligente</h3>
-          <p>O contato que chega hoje se perde no meio de mil mensagens. A gente organiza o caminho dele.</p>
+          <h3>Presença &amp; páginas sob medida</h3>
+          <p>Sites leves, rápidos no celular, que herdam a mesma identidade simbólica da marca e conduzem direto para a conversa no WhatsApp.</p>
           <ul>
-            <li>Fluxos que registram e organizam contatos</li>
-            <li>Respostas e avisos que poupam tempo da equipe</li>
-            <li>Menos mensagem repetida, mais conversa que fecha</li>
+            <li>Identidade própria, sem cara de modelo pronto</li>
+            <li>Domínio no nome da empresa</li>
+            <li>Ficha do Google e QR code para o balcão</li>
+            <li>Botão de WhatsApp no lugar certo</li>
           </ul>
         </article>
 
         <article class="card">
           <span class="num">03</span>
-          <h3>Projetos especiais e IA aplicada</h3>
-          <p>Quando o problema não cabe numa página, a gente desenha a solução do zero.</p>
+          <h3>Infraestrutura, automação &amp; IA</h3>
+          <p>Quando o problema não cabe numa página, desenhamos a solução e colocamos para rodar em servidor: fluxo, painel, agente.</p>
           <ul>
-            <li>Sistemas internos simples</li>
-            <li>Catálogos e orçamentos digitais</li>
+            <li>Sistemas internos e painéis simples</li>
+            <li>Captação inteligente e fluxos operacionais</li>
             <li>Atendimento com IA treinada no seu negócio</li>
+            <li>Projetos especiais rodando em nuvem</li>
           </ul>
         </article>
       </div>
 
-      <div class="espaco-livre">
-        <span><b>Novas frentes entram aqui.</b> A estrutura já está pronta para crescer sem refazer a página.</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="confianca">
-    <div class="wrap">
-      <span class="rotulo">Como trabalhamos</span>
-      <h2 class="sec-tit">Você fica com o controle. Sempre.</h2>
-      <p class="sec-sub">Nada fica preso a uma plataforma que cobra mensalidade e trava o seu acesso.</p>
-
-      <div class="conf">
-        <div>
-          <h3>O domínio é seu</h3>
-          <p>Registrado no seu nome. Se um dia quiser trocar de profissional, leva tudo com você.</p>
-        </div>
-        <div>
-          <h3>Código limpo, sem travar</h3>
-          <p>Página leve, feita à mão. Sem plugin que quebra, sem atualização que derruba o site.</p>
-        </div>
-        <div>
-          <h3>Sem plataforma pesada</h3>
-          <p>Você não depende de painel de terceiro nem de assinatura para o site continuar no ar.</p>
+      <!-- SLOTS MODULARES: para plugar novos produtos/portfólios, duplique um <article class="card"> acima
+           e acrescente uma linha em .slots abaixo. Nunca listar aqui demos de clientes concorrentes. -->
+      <div class="faixa-expansao">
+        <span><b>Capacidades &amp; projetos em expansão.</b> A estrutura já nasce modular: novos serviços entram como novos cards, sem refazer a página.</span>
+        <div class="slots">
+          <span>Vídeo &amp; social</span>
+          <span>Agentes de atendimento</span>
+          <span>Monitoramento</span>
+          <span>Sistemas internos</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="contato" class="fechar">
+  <section id="contato">
     <div class="wrap">
       <span class="rotulo">Contato</span>
-      <h2>Me conta o que você faz. Eu digo o que faz sentido.</h2>
-      <p>Uma conversa curta pelo WhatsApp. Se der para ajudar, eu digo como. Se não der, eu digo também.</p>
-      <a class="btn" href="https://wa.me/MEU_WHATSAPP?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conversar.">Chamar no WhatsApp</a>
+      <div class="contato-grid">
+        <div>
+          <h2 class="sec-tit">Fale com a nossa equipe e diga o que o negócio precisa.</h2>
+          <p class="sec-sub">Uma conversa curta pelo WhatsApp. Se conseguimos ajudar, explicamos como. Se não, dizemos também.</p>
+          <a class="btn" href="https://wa.me/SEU_WHATSAPP_AQUI?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conversar." style="margin-top:28px">Chamar no WhatsApp</a>
+        </div>
+
+        <div class="passos">
+          <div class="passo"><b>1</b><span><i>Diagnóstico de posicionamento e gargalo</i>O que falta hoje e onde o cliente desiste.</span></div>
+          <div class="passo"><b>2</b><span><i>Estudo simbólico e protótipo real</i>Um endereço de verdade, para abrir no celular.</span></div>
+          <div class="passo"><b>3</b><span><i>Entrega e operação no seu domínio</i>Com HTTPS, backup e o acesso nas suas mãos.</span></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -223,8 +372,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 
 <footer>
   <div class="wrap">
-    <span>Estrutura digital para negócios locais · Birigui/SP</span>
-    <span>Página em construção — número de contato a definir.</span>
+    <span style="display:flex;align-items:center;gap:10px"><svg class="sim" viewBox="0 0 64 64" width="18" height="18" aria-hidden="true"><path d="M8 52H56M20 12V52M20 24H44M20 38H36M44 24L56 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square"/><circle cx="56" cy="12" r="3.5" fill="#C8A96E"/></svg> Estrutura local · Marca, presença digital e servidores · Birigui/SP</span>
   </div>
 </footer>
 
