@@ -41,27 +41,31 @@ section{border-top:1px solid var(--linha)}
 
 /* topo */
 header{position:sticky;top:0;z-index:30;background:rgba(10,11,14,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--linha)}
-.topo{display:flex;align-items:center;justify-content:space-between;height:62px;max-width:var(--max);margin:0 auto;padding:0 24px}
+.topo{display:flex;align-items:center;justify-content:space-between;height:58px;max-width:var(--max);margin:0 auto;padding:0 24px}
 .marca{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;letter-spacing:-.02em}
 .nav{display:none;gap:28px;font-size:.87rem;color:var(--suave)}
 .nav a:hover{color:var(--texto)}
 
 /* hero */
-.hero{padding:76px 0 0;border-top:0}
-.hero .rotulo{display:block;margin-bottom:20px}
-.hero h1{font-size:clamp(2.1rem,6.6vw,3.9rem);line-height:1.02;max-width:19ch}
-.hero .apoio{color:var(--suave);font-size:1.06rem;max-width:52ch;margin-top:22px}
-.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero{padding:52px 0 0;border-top:0}
+.hero .rotulo{display:block;margin-bottom:16px}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.02;max-width:22ch}
+.hero .apoio{color:var(--suave);font-size:1rem;max-width:54ch;margin-top:18px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--acento);color:#0A0B0E;font-weight:500;font-size:.94rem;padding:15px 26px;border:1px solid var(--acento);transition:opacity .2s}
 .btn:hover{opacity:.86}
 .btn-linha{background:transparent;color:var(--texto);border:1px solid var(--linha-forte)}
 .btn-linha:hover{border-color:var(--acento);color:var(--acento);opacity:1}
 
 /* faixa que já começa na dobra */
-.faixa{margin-top:56px;border-top:1px solid var(--linha);padding:26px 0 0;display:grid;gap:18px}
-.faixa .tira{display:grid;grid-template-columns:1fr;gap:14px}
-.faixa .tira img{width:100%;height:170px;object-fit:cover;object-position:top;border:1px solid var(--linha);opacity:.9}
-.faixa .legenda{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:#6B7280}
+.faixa{margin-top:44px;border-top:1px solid var(--linha);padding:22px 0 0;display:grid;gap:12px}
+.faixa .tira{display:block;border:1px solid var(--linha);background:var(--bg2);transition:border-color .2s}
+.faixa .tira:hover{border-color:var(--acento)}
+.faixa .tira img{width:100%;height:132px;object-fit:cover;object-position:top;opacity:.86;transition:opacity .2s}
+.faixa .tira:hover img{opacity:1}
+.faixa .cap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:#8A9099}
+.faixa .cap em{font-style:normal;color:var(--acento);opacity:0;transition:opacity .2s}
+.faixa .tira:hover .cap em{opacity:1}
 
 /* trabalhos */
 .trabalhos{padding:84px 0 92px}
@@ -106,10 +110,9 @@ footer{border-top:1px solid var(--linha);padding:26px 0 54px;color:#6B7280;font-
 
 @media(min-width:820px){
   .nav{display:flex}
-  .hero{padding:96px 0 0}
-  .faixa{margin-top:64px}
-  .faixa .tira{grid-template-columns:1fr 1fr;gap:18px}
-  .faixa .tira img{height:230px}
+  .hero{padding:64px 0 0}
+  .faixa{margin-top:36px;grid-template-columns:1fr 1fr;gap:18px}
+  .faixa .tira img{height:150px}
   .trabalhos{padding:104px 0 110px}
   .estudo-1 .tela{aspect-ratio:16/10}
   .estudo-2{grid-template-columns:1fr .92fr;margin-top:64px;margin-left:auto;max-width:1080px}
@@ -150,15 +153,15 @@ footer{border-top:1px solid var(--linha);padding:26px 0 54px;color:#6B7280;font-
         <a class="btn btn-linha" href="#contato">Iniciar conversa</a>
       </div>
 
-      <div class="faixa" aria-hidden="true">
-        <div class="tira">
-          <img src="img/estudo-a-desktop-v8.png" alt="" loading="lazy">
-          <img src="img/estudo-b-desktop-v8.png" alt="" loading="lazy">
-        </div>
-        <div class="legenda">
-          <span>Casa Amora — estética &amp; cuidado</span>
-          <span>Núcleo Vértice — clínica &amp; performance</span>
-        </div>
+      <div class="faixa">
+        <a class="tira" href="./amostras/estudo-a-casa-amora.html">
+          <img src="img/estudo-a-desktop-v8.png" alt="Casa Amora — estética &amp; cuidado" loading="lazy">
+          <span class="cap">Casa Amora — estética &amp; cuidado<em>Abrir estudo →</em></span>
+        </a>
+        <a class="tira" href="./amostras/estudo-b-nucleo-vertice.html">
+          <img src="img/estudo-b-desktop-v8.png" alt="Núcleo Vértice — clínica &amp; performance" loading="lazy">
+          <span class="cap">Núcleo Vértice — clínica &amp; performance<em>Abrir estudo →</em></span>
+        </a>
       </div>
     </div>
   </section>
@@ -222,7 +225,7 @@ footer{border-top:1px solid var(--linha);padding:26px 0 54px;color:#6B7280;font-
       <h2>Quando estiver pronto para ocupar o espaço que já é seu, comece por uma conversa.</h2>
       <p>Conte o momento da sua empresa em poucas linhas. Respondemos com clareza.</p>
       <div class="acoes">
-        <a class="btn" href="https://wa.me/SEU_WHATSAPP_AQUI?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conversar.">Abrir conversa no WhatsApp</a>
+        <a class="btn" href="https://wa.me/5518991656117?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conversar.">Abrir conversa no WhatsApp</a>
       </div>
     </div>
   </section>
