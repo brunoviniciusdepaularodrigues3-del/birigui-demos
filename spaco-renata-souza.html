@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPAço Renata Souza — Estética · Saúde · Bem-estar · Centro de Birigui em Birigui</title>
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="SPAço Renata Souza em Birigui/SP. 5,0 no Google com 164 avaliações. Massagem relaxante, drenagem linfática, massoterapia e limpeza de pele no centro de Birigui. Atendimento personalizado para reduzir medidas, aliviar dores e cuidar do estresse.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --areia:#F8F6F2;
+    --areia-2:#EFEBE3;
+    --musgo:#1F3A33;
+    --musgo-2:#2E5348;
+    --dourado:#B08D57;
+    --tinta:#22201C;
+    --suave:#6B665E;
+    --linha:#E2DDD3;
+    --branco:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--areia);color:var(--tinta);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .serif{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:600;letter-spacing:-.01em}
+
+  /* ── topo ── */
+  header{position:sticky;top:0;z-index:20;background:rgba(248,246,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+  .topo{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+  .marca{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0;flex:1}
+  .monograma{width:38px;height:38px;flex:none;border:1px solid var(--dourado);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.05rem;font-weight:600;color:var(--musgo);letter-spacing:.02em}
+  .marca .nome{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .nav{display:none;gap:26px;font-size:.86rem;color:var(--suave)}
+  .nav a{text-decoration:none}
+  .nav a:hover{color:var(--musgo)}
+  .topo .btn{flex:none}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--musgo);color:#fff;text-decoration:none;font-weight:500;font-size:.92rem;letter-spacing:.01em;padding:13px 22px;border-radius:2px;border:1px solid var(--musgo);transition:background .18s ease,transform .18s ease}
+  .btn:hover{background:var(--musgo-2);transform:translateY(-1px)}
+  .btn:focus-visible{outline:2px solid var(--dourado);outline-offset:3px}
+  .btn.linha{background:transparent;color:var(--musgo);border-color:var(--musgo)}
+  .btn.linha:hover{background:rgba(31,58,51,.06)}
+  .btn.pequeno{padding:10px 16px;font-size:.84rem}
+
+  /* ── hero ── */
+  .hero{padding:0 0 0}
+  .hero .grade{display:grid;grid-template-columns:1fr;gap:0}
+  .hero .texto{padding:44px 0 34px}
+  .sobrescrito{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dourado);font-weight:500;margin-bottom:18px}
+  h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(2.4rem,9vw,3.9rem);line-height:1.02;letter-spacing:-.02em;color:var(--musgo);margin-bottom:20px}
+  .hero .lead{font-size:1.05rem;color:var(--suave);max-width:44ch;margin-bottom:28px}
+  .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+  .nota-linha{display:inline-flex;align-items:center;gap:9px;font-size:.84rem;color:var(--suave);padding-top:18px;border-top:1px solid var(--linha);width:100%;max-width:340px}
+  .nota-linha b{color:var(--tinta);font-weight:600}
+  .estrelas{color:var(--dourado);letter-spacing:1px;font-size:.82rem}
+
+  .capa{position:relative;background:var(--areia-2);min-height:340px;overflow:hidden}
+  .capa img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+  .capa .credito{position:absolute;left:0;right:0;bottom:0;padding:26px 22px 12px;font-size:.68rem;color:rgba(255,255,255,.85);background:linear-gradient(transparent,rgba(0,0,0,.45))}
+
+  /* ── seções ── */
+  section{padding:60px 0}
+  .sec-topo{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:26px}
+  h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(1.7rem,5vw,2.4rem);letter-spacing:-.01em;color:var(--musgo);line-height:1.1}
+  .linha-dourada{width:44px;height:1px;background:var(--dourado);margin:14px 0 0}
+  .sub{color:var(--suave);font-size:.96rem;max-width:50ch;margin-top:10px}
+
+  /* tratamentos */
+  .tratamentos{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--linha)}
+  .tratamento{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--linha)}
+  .tratamento .num{font-family:'Cormorant Garamond',Georgia,serif;color:var(--dourado);font-size:1.15rem;min-width:26px}
+  .tratamento h3{font-size:1rem;font-weight:600;margin-bottom:3px}
+  .tratamento p{color:var(--suave);font-size:.9rem}
+  .aviso{font-size:.78rem;color:var(--suave);margin-top:18px}
+
+  /* depoimentos */
+  .depoimentos{background:var(--musgo);color:#EDE9E1;padding:60px 0}
+  .depoimentos h2{color:#fff}
+  .depoimentos .sub{color:rgba(237,233,225,.75)}
+  .cartoes{display:grid;grid-template-columns:1fr;gap:18px;margin-top:30px}
+  .depo{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);padding:24px}
+  .depo .estrelas{color:#D9B77E}
+  .depo blockquote{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.25rem;line-height:1.3;margin:12px 0 16px;color:#fff}
+  .depo cite{font-style:normal;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:rgba(237,233,225,.6)}
+  .depo-fonte{margin-top:22px;font-size:.78rem;color:rgba(237,233,225,.55)}
+
+  /* local */
+  .local{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
+  .local .info h3{font-size:.95rem;font-weight:600;margin-bottom:8px}
+  .local .info p{color:var(--suave);font-size:.95rem;margin-bottom:16px}
+  .horarios{list-style:none;font-size:.88rem;color:var(--suave);margin-bottom:22px}
+  .horarios li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dashed var(--linha)}
+  .horarios li span:last-child{color:var(--tinta)}
+  .mapa{width:100%;height:320px;border:0;display:block;filter:grayscale(.25) contrast(.96)}
+  .mapa-fallback{width:100%;height:320px;background:var(--areia-2);display:none;align-items:center;justify-content:center;text-align:center;color:var(--suave);font-size:.88rem;padding:24px}
+
+  /* rodapé */
+  footer{border-top:1px solid var(--linha);padding:36px 0 100px;font-size:.86rem;color:var(--suave)}
+  footer .colunas{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+  footer a{text-decoration:none;color:var(--tinta);font-weight:500}
+  footer .marca-rodape{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;color:var(--musgo);font-weight:600}
+  .aviso-demo{margin-top:22px;font-size:.74rem;opacity:.8}
+
+  /* whatsapp flutuante: só ícone, canto, mobile */
+  .zap{position:fixed;right:16px;bottom:16px;z-index:30;width:54px;height:54px;border-radius:50%;background:var(--musgo);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(31,58,51,.32)}
+  .zap svg{width:26px;height:26px;fill:#fff}
+  .zap:focus-visible{outline:2px solid var(--dourado);outline-offset:3px}
+
+  @media (min-width:768px){
+    .nav{display:flex}
+    .hero .grade{grid-template-columns:1fr 1fr;min-height:560px}
+    .hero .texto{display:flex;flex-direction:column;justify-content:center;padding:60px 56px 60px 0}
+    .capa{min-height:560px}
+    .capa .credito{padding:26px 26px 14px}
+    .tratamentos{grid-template-columns:1fr 1fr;column-gap:48px}
+    .cartoes{grid-template-columns:repeat(3,1fr)}
+    .local{grid-template-columns:1fr 1fr;gap:48px}
+    footer{padding-bottom:40px}
+    .zap{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#inicio">
+      <span class="monograma" aria-hidden="true">RS</span>
+      <span class="nome">SPAço Renata Souza</span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#local">Onde ficamos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <div class="grade">
+        <div class="texto">
+          <p class="sobrescrito">Estética · Saúde · Bem-estar · Centro de Birigui</p>
+          <h1>Cuidar de você por inteiro, com calma e acolhimento.</h1>
+          <p class="lead">Massagem relaxante, drenagem linfática, massoterapia e limpeza de pele no centro de Birigui. Atendimento personalizado para reduzir medidas, aliviar dores e cuidar do estresse.</p>
+          <div class="acoes">
+            <a class="btn" href="https://wa.me/5518991310980?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20os%20hor%C3%A1rios.">Agendar pelo WhatsApp</a>
+          </div>
+          <div class="nota-linha">
+            <span class="estrelas" aria-hidden="true">★★★★★</span>
+            <span><b>5,0</b> no Google · 164 avaliações</span>
+          </div>
+        </div>
+        <div class="capa">
+          <img src="img/capa-renata.jpg" alt="Foto de atendimento em clínica de estética" loading="eager">
+          <span class="credito">Foto ilustrativa (Unsplash). Trocar pela foto real da clínica.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tratamentos">
+    <div class="wrap">
+      <div class="sec-topo">
+        <div>
+          <h2>Tratamentos</h2>
+          <div class="linha-dourada"></div>
+          <p class="sub">Técnicas manuais e terapias naturais, com atendimento individual.</p>
+        </div>
+      </div>
+      <div class="tratamentos">
+                <article class="tratamento">
+          <span class="num" aria-hidden="true">01</span>
+          <div>
+            <h3>Massagem relaxante</h3>
+            <p>Para aliviar tensão, estresse e ansiedade.</p>
+          </div>
+        </article>
+        <article class="tratamento">
+          <span class="num" aria-hidden="true">02</span>
+          <div>
+            <h3>Drenagem linfática</h3>
+            <p>Ajuda a reduzir medidas e o inchaço.</p>
+          </div>
+        </article>
+        <article class="tratamento">
+          <span class="num" aria-hidden="true">03</span>
+          <div>
+            <h3>Massoterapia</h3>
+            <p>Alívio de dores no corpo e melhora do bem-estar.</p>
+          </div>
+        </article>
+        <article class="tratamento">
+          <span class="num" aria-hidden="true">04</span>
+          <div>
+            <h3>Limpeza de pele</h3>
+            <p>Cuidado para a pele do rosto, com viço e leveza.</p>
+          </div>
+        </article>
+        <article class="tratamento">
+          <span class="num" aria-hidden="true">05</span>
+          <div>
+            <h3>Terapias naturais</h3>
+            <p>Cuidados que ajudam no sono, na autoestima e na qualidade de vida.</p>
+          </div>
+        </article>
+        <article class="tratamento">
+          <span class="num" aria-hidden="true">06</span>
+          <div>
+            <h3>Avaliação inicial</h3>
+            <p>Conversa para entender o que você precisa e montar o plano.</p>
+          </div>
+        </article>
+      </div>
+      <p class="aviso">Lista baseada no que a clínica informa no Google. Ajustar nomes, protocolos e valores com a equipe.</p>
+    </div>
+  </section>
+
+  <section id="depoimentos" class="depoimentos">
+    <div class="wrap">
+      <h2>O que dizem quem já passou por aqui</h2>
+      <div class="linha-dourada"></div>
+      <p class="sub">Avaliações reais publicadas no Google.</p>
+      <div class="cartoes">
+                <figure class="depo">
+          <span class="estrelas" aria-hidden="true">★★★★★</span>
+          <blockquote>“Experiência incrível! A massagem muito relaxante e aliviou consideravelmente as dores que estou sentindo há dias nas pernas, costas e ombro. Profissional competente, atenciosa e o espaço extremamente limpo e aconchegante. Amei e super recomendo.”</blockquote>
+          <cite>Silvania Gajardone</cite>
+        </figure>
+        <figure class="depo">
+          <span class="estrelas" aria-hidden="true">★★★★★</span>
+          <blockquote>“Uma profissional excelente!!! A massagem foi 1 hora e amei. Me senti super a vontade. Resultados que tive: menos tensão, mais relaxamento, melhora do bem estar, realmente meu estresse foi embora, rsrs. Virei cliente 😍 Recomendo muito 🤩”</blockquote>
+          <cite>Larissa</cite>
+        </figure>
+        <figure class="depo">
+          <span class="estrelas" aria-hidden="true">★★★★★</span>
+          <blockquote>“Excelente profissional, ambiente climatizado e preparado pra ter a melhor experiência. Amo as massagens da Renata.”</blockquote>
+          <cite>Amanda Marasca</cite>
+        </figure>
+      </div>
+      <p class="depo-fonte">5,0 no Google · 164 avaliações</p>
+    </div>
+  </section>
+
+  <section id="local">
+    <div class="wrap">
+      <div class="sec-topo">
+        <div>
+          <h2>Onde ficamos</h2>
+          <div class="linha-dourada"></div>
+        </div>
+      </div>
+      <div class="local">
+        <div class="info">
+          <h3>SPAço Renata Souza</h3>
+          <p>R. Siqueira Campos, 197 - Centro, Birigui - SP, 16200-055</p>
+          <ul class="horarios">
+                        <li><span>terça-feira</span><span>08:00 – 18:00</span></li>
+            <li><span>quarta-feira</span><span>08:00 – 18:00</span></li>
+            <li><span>quinta-feira</span><span>08:00 – 18:00</span></li>
+            <li><span>sexta-feira</span><span>08:00 – 18:00</span></li>
+            <li><span>sábado</span><span>08:00 – 18:00</span></li>
+            <li><span>domingo</span><span>Fechado</span></li>
+            <li><span>segunda-feira</span><span>08:00 – 18:00</span></li>
+          </ul>
+          <a class="btn linha" href="https://www.google.com/maps/search/?api=1&query=R.%20Siqueira%20Campos%2C%20197%20-%20Centro%2C%20Birigui%20-%20SP%2C%2016200-055%2C%20Brasil" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+        <div>
+          <iframe class="mapa" title="Mapa do endereço" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=R.%20Siqueira%20Campos%2C%20197%20-%20Centro%2C%20Birigui%20-%20SP%2C%2016200-055%2C%20Brasil&output=embed"></iframe>
+          <div class="mapa-fallback" id="mapaFallback">Mapa indisponível agora. Use o botão “Abrir no Google Maps”.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="colunas">
+      <div>
+        <div class="marca-rodape">SPAço Renata Souza</div>
+        R. Siqueira Campos, 197 - Centro, Birigui - SP, 16200-055
+      </div>
+      <div>
+        <a href="tel:+5518991310980">(18) 99131-0980</a><br>
+        <a href="https://wa.me/5518991310980?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20os%20hor%C3%A1rios.">Chamar no WhatsApp</a>
+      </div>
+    </div>
+    <p class="aviso-demo">Demonstração visual — página não oficial. Textos, fotos e identidade visual a confirmar com a clínica.</p>
+  </div>
+</footer>
+
+<a class="zap" href="https://wa.me/5518991310980?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20os%20hor%C3%A1rios." aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.95 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.23-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.88-9.9 9.88zM20.46 3.55A11.8 11.8 0 0 0 12.05.02C5.5.02.17 5.35.17 11.9c0 2.09.55 4.14 1.59 5.94L.07 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.54 0 11.87-5.33 11.87-11.88 0-3.17-1.24-6.16-3.48-8.4z"/></svg>
+</a>
+
+<script>
+  (function(){
+    var f=document.querySelector('.mapa'), fb=document.getElementById('mapaFallback'), ok=false;
+    if(!f||!fb) return;
+    f.addEventListener('load', function(){ ok=true; });
+    setTimeout(function(){ if(!ok){ f.style.display='none'; fb.style.display='flex'; } }, 4000);
+  })();
+</script>
+</body>
+</html>
