@@ -3,25 +3,230 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Demos — clínicas de Birigui</title>
+<title>Estrutura digital para negócios locais — Birigui/SP</title>
+<meta name="description" content="Sites sob medida, automação e sistemas para negócios locais de Birigui. Domínio no seu nome, página rápida no celular, conversa direto no WhatsApp.">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0A0B0E">
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-body{font-family:system-ui,sans-serif;background:#F4F7F8;color:#0E2A32;margin:0;padding:40px 20px}
-.wrap{max-width:680px;margin:0 auto}
-h1{font-size:1.4rem;letter-spacing:-.02em;margin-bottom:6px}
-p{color:#6E7C83;font-size:.92rem;margin-bottom:26px}
-a.card{display:block;background:#fff;border:1px solid #DCE4E7;border-radius:10px;padding:18px 20px;margin-bottom:12px;text-decoration:none;color:inherit}
-a.card b{display:block;font-size:1.02rem}
-a.card span{color:#6E7C83;font-size:.86rem}
+:root{
+  --bg:#0A0B0E;
+  --bg2:#111318;
+  --linha:rgba(255,255,255,.08);
+  --linha-forte:rgba(255,255,255,.16);
+  --texto:#F4F4F5;
+  --suave:#9CA3AF;
+  --acento:#C8A96E;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--texto);
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,.marca{font-family:'Syne',system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;margin:0}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:96px 0;border-top:1px solid var(--linha)}
+.rotulo{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--acento);font-weight:500}
+.sec-tit{font-size:clamp(1.55rem,3.4vw,2.3rem);line-height:1.15;margin:18px 0 14px}
+.sec-sub{color:var(--suave);max-width:56ch;font-size:1.02rem}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(10,11,14,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--linha)}
+.topo{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:var(--max);margin:0 auto;padding:0 24px}
+.marca{display:flex;align-items:center;gap:10px;font-size:.98rem;letter-spacing:-.01em}
+.simbolo{width:22px;height:22px;border:1px solid var(--acento);display:grid;place-items:center;font-family:'Syne',sans-serif;font-size:.7rem;color:var(--acento)}
+.nav{display:none;gap:28px;font-size:.9rem;color:var(--suave)}
+.nav a:hover{color:var(--texto)}
+.topo .btn{display:none}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acento);color:#0A0B0E;font-weight:500;font-size:.94rem;padding:14px 22px;border:1px solid var(--acento);transition:opacity .2s}
+.btn:hover{opacity:.88}
+.btn-ghost{background:transparent;color:var(--texto);border:1px solid var(--linha-forte)}
+.btn-ghost:hover{border-color:var(--acento);color:var(--acento);opacity:1}
+
+/* hero */
+.hero{padding:72px 0 80px;border-top:0}
+.hero h1{font-size:clamp(2rem,6.2vw,3.5rem);line-height:1.06;max-width:19ch}
+.hero .linha-acento{color:var(--acento)}
+.hero p{color:var(--suave);font-size:1.06rem;max-width:52ch;margin-top:22px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero .prova{margin-top:44px;padding-top:22px;border-top:1px solid var(--linha);display:flex;flex-wrap:wrap;gap:14px 28px;font-size:.86rem;color:var(--suave)}
+.hero .prova b{color:var(--texto);font-weight:500}
+.fio{position:absolute;inset:0;pointer-events:none;opacity:.55}
+.hero-in{position:relative}
+
+/* solucoes */
+.cards{display:grid;gap:16px;margin-top:44px}
+.card{border:1px solid var(--linha);background:var(--bg2);padding:30px 26px;display:flex;flex-direction:column;gap:14px}
+.card .num{font-family:'Syne',sans-serif;font-size:.78rem;color:var(--acento);letter-spacing:.08em}
+.card h3{font-size:1.16rem;line-height:1.25}
+.card p{color:var(--suave);font-size:.96rem}
+.card ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.9rem;color:var(--suave)}
+.card li{padding-left:16px;position:relative}
+.card li:before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border:1px solid var(--acento);transform:rotate(45deg)}
+.espaco-livre{margin-top:16px;border:1px dashed var(--linha-forte);padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--suave);font-size:.92rem}
+.espaco-livre b{color:var(--texto);font-weight:500}
+
+/* confianca */
+.conf{display:grid;gap:1px;margin-top:44px;background:var(--linha);border:1px solid var(--linha)}
+.conf div{background:var(--bg);padding:26px 24px}
+.conf h3{font-size:1rem;margin-bottom:8px}
+.conf p{color:var(--suave);font-size:.93rem}
+
+/* cta final */
+.fechar{text-align:left}
+.fechar h2{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.1;max-width:24ch}
+.fechar p{color:var(--suave);max-width:48ch;margin:18px 0 30px}
+
+/* rodape */
+footer{border-top:1px solid var(--linha);padding:34px 0 60px;color:var(--suave);font-size:.84rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+
+@media(min-width:820px){
+  .nav{display:flex}
+  .topo .btn{display:inline-flex;padding:10px 18px;font-size:.86rem}
+  section{padding:120px 0}
+  .hero{padding:120px 0 110px}
+  .hero-in{max-width:820px}
+  .cards{grid-template-columns:repeat(3,1fr);gap:20px}
+  .conf{grid-template-columns:repeat(3,1fr)}
+}
+.secao-nota{font-size:.82rem;color:#6B7280;margin-top:22px}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>Demos de sites — clínicas de Birigui</h1>
-  <p>Páginas de demonstração, não oficiais. Abra no celular para ver como ficam.</p>
-  <a class="card" href="fernando-pazian.html"><b>Fernando Pazian — Emagrecimento e Estética</b><span>Clínica moderna, foco em resultado</span></a>
-  <a class="card" href="spaco-renata-souza.html"><b>SPAço Renata Souza</b><span>Beleza, estética e saúde — clima de spa</span></a>
-</div>
+
+<header>
+  <div class="topo">
+    <a class="marca" href="#topo"><span class="simbolo">EF</span> Estrutura local</a>
+    <nav class="nav">
+      <a href="#solucoes">O que fazemos</a>
+      <a href="#confianca">Como trabalhamos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-ghost" href="https://wa.me/MEU_WHATSAPP?text=Ol%C3%A1!%20Vim%20pelo%20site.">WhatsApp</a>
+  </div>
+</header>
+
+<main id="topo">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-in">
+        <span class="rotulo">Birigui e região</span>
+        <h1>Seu negócio é bom de verdade. <span class="linha-acento">No Google, ele ainda não parece.</span></h1>
+        <p>Quando alguém procura o que você faz, o que aparece é uma página lenta, um perfil sem informação ou nada. A gente monta a estrutura que resolve isso: um site rápido no celular, no seu nome, com o botão de conversa na frente.</p>
+        <div class="acoes">
+          <a class="btn" href="https://wa.me/MEU_WHATSAPP?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conversar.">Conversar no WhatsApp</a>
+          <a class="btn btn-ghost" href="#solucoes">Ver o que fazemos</a>
+        </div>
+        <div class="prova">
+          <span><b>Domínio no seu nome</b></span>
+          <span><b>Página leve</b>, abre em segundos no 4G</span>
+          <span><b>Você mantém o controle</b> de tudo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solucoes">
+    <div class="wrap">
+      <span class="rotulo">O que fazemos</span>
+      <h2 class="sec-tit">Três frentes, e cada uma resolve um pedaço diferente.</h2>
+      <p class="sec-sub">Começamos pelo que dá retorno mais rápido e crescemos conforme o negócio pede.</p>
+
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Presença e páginas sob medida</h3>
+          <p>Uma página com a cara do seu negócio, feita para quem chega pelo celular e decide em poucos segundos.</p>
+          <ul>
+            <li>Identidade própria, sem cara de modelo pronto</li>
+            <li>Abre rápido no celular</li>
+            <li>Domínio no nome do seu negócio</li>
+            <li>Botão de WhatsApp no lugar certo</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Automação e captação inteligente</h3>
+          <p>O contato que chega hoje se perde no meio de mil mensagens. A gente organiza o caminho dele.</p>
+          <ul>
+            <li>Fluxos que registram e organizam contatos</li>
+            <li>Respostas e avisos que poupam tempo da equipe</li>
+            <li>Menos mensagem repetida, mais conversa que fecha</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Projetos especiais e IA aplicada</h3>
+          <p>Quando o problema não cabe numa página, a gente desenha a solução do zero.</p>
+          <ul>
+            <li>Sistemas internos simples</li>
+            <li>Catálogos e orçamentos digitais</li>
+            <li>Atendimento com IA treinada no seu negócio</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="espaco-livre">
+        <span><b>Novas frentes entram aqui.</b> A estrutura já está pronta para crescer sem refazer a página.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="confianca">
+    <div class="wrap">
+      <span class="rotulo">Como trabalhamos</span>
+      <h2 class="sec-tit">Você fica com o controle. Sempre.</h2>
+      <p class="sec-sub">Nada fica preso a uma plataforma que cobra mensalidade e trava o seu acesso.</p>
+
+      <div class="conf">
+        <div>
+          <h3>O domínio é seu</h3>
+          <p>Registrado no seu nome. Se um dia quiser trocar de profissional, leva tudo com você.</p>
+        </div>
+        <div>
+          <h3>Código limpo, sem travar</h3>
+          <p>Página leve, feita à mão. Sem plugin que quebra, sem atualização que derruba o site.</p>
+        </div>
+        <div>
+          <h3>Sem plataforma pesada</h3>
+          <p>Você não depende de painel de terceiro nem de assinatura para o site continuar no ar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="fechar">
+    <div class="wrap">
+      <span class="rotulo">Contato</span>
+      <h2>Me conta o que você faz. Eu digo o que faz sentido.</h2>
+      <p>Uma conversa curta pelo WhatsApp. Se der para ajudar, eu digo como. Se não der, eu digo também.</p>
+      <a class="btn" href="https://wa.me/MEU_WHATSAPP?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conversar.">Chamar no WhatsApp</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Estrutura digital para negócios locais · Birigui/SP</span>
+    <span>Página em construção — número de contato a definir.</span>
+  </div>
+</footer>
+
 </body>
 </html>
