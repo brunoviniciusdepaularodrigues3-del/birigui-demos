@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Núcleo Vértice — Clínica &amp; performance</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Núcleo Vértice. Método, protocolo e acompanhamento para resultado que se sustenta.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --petroleo:#0E2A32;
+  --petroleo-2:#12343D;
+  --petroleo-3:#0A1F25;
+  --branco:#F5F7F7;
+  --suave:#8FA3A8;
+  --linha:rgba(245,247,247,.14);
+  --linha-forte:rgba(245,247,247,.28);
+  --acento:#2BB3C0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background:var(--petroleo);color:var(--branco);
+  font-family:'Archivo',system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+
+/* ── split 50/50 em 100vh ── */
+.split{display:grid;grid-template-columns:1fr;min-height:100vh}
+.esq{background:var(--petroleo);padding:34px 24px 44px;display:flex;flex-direction:column;justify-content:space-between}
+.dir{position:relative;overflow:hidden;background:var(--petroleo-3);min-height:56vh}
+.dir img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.08) saturate(.92)}
+.dir .vinheta{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,42,50,.72) 0%,rgba(14,42,50,.18) 42%,rgba(10,31,37,.86) 100%)}
+.dir .credito{position:absolute;left:0;right:0;bottom:0;padding:12px 20px;font-size:.56rem;letter-spacing:.1em;color:rgba(245,247,247,.55)}
+
+/* topo */
+.topo{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.marca{font-family:'Archivo',sans-serif;font-weight:700;font-size:.98rem;letter-spacing:.02em;text-transform:uppercase}
+.marca span{color:var(--acento)}
+.topo .tel{font-size:.7rem;letter-spacing:.12em;color:var(--suave);text-transform:uppercase}
+
+/* índice vertical */
+.indice{display:none;flex-direction:column;gap:14px;margin:30px 0 0;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+.indice a{display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--linha);transition:color .2s}
+.indice a b{font-weight:400;color:var(--acento)}
+.indice a:hover{color:var(--branco)}
+
+/* título */
+.titulo{margin:38px 0 0}
+.titulo .rotulo{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--acento);margin-bottom:16px;white-space:nowrap}
+.titulo h1{font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(2rem,5.2vw,3.1rem);line-height:1.04;letter-spacing:-.02em}
+.titulo p{color:var(--suave);font-size:.95rem;max-width:38ch;margin-top:18px}
+
+/* contorno */
+.contorno{
+  display:inline-flex;align-items:center;gap:12px;margin-top:30px;
+  border:1px solid var(--linha-forte);padding:14px 22px;
+  font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;
+  transition:border-color .2s,background .2s;
+}
+.contorno:hover{border-color:var(--acento);background:rgba(43,179,192,.08)}
+
+/* etapas (abaixo do split no mobile) */
+.etapas{display:grid;gap:0;margin:34px 0 0;border-top:1px solid var(--linha)}
+.etapas .etapa{display:grid;grid-template-columns:32px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--linha)}
+.etapas .etapa b{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:.72rem;color:var(--acento);letter-spacing:.08em}
+.etapas .etapa h3{font-family:'Archivo',sans-serif;font-weight:600;font-size:1rem;letter-spacing:-.01em}
+.etapas .etapa p{color:var(--suave);font-size:.88rem;margin-top:4px}
+
+.rodape{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;padding:22px 24px 30px;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--suave);border-top:1px solid var(--linha)}
+.rodape .aviso{text-transform:none;letter-spacing:.04em;opacity:.7}
+
+@media(min-width:900px){
+  .split{grid-template-columns:1fr 1fr;min-height:100vh}
+  .esq{padding:38px 48px 40px}
+  .topo{min-height:20px;align-items:flex-start}
+  .indice{margin-top:26px}
+  .dir{min-height:100vh}
+  .titulo{margin-top:26px}
+  .titulo h1{font-size:clamp(2.2rem,3.4vw,3.2rem)}
+  .etapas{margin-top:auto;padding-top:30px}
+  .indice{display:flex;margin:30px 0 0;max-width:260px}
+  .rodape{padding:22px 48px 26px}
+}
+</style>
+</head>
+<body>
+
+<div class="split">
+  <div class="esq">
+    <div class="topo">
+      <span class="marca">Núcleo <span>Vértice</span></span>
+      <span class="tel">Clínica &amp; performance</span>
+    </div>
+
+    <nav class="indice" aria-label="Seções">
+      <a href="#etapas"><b>01</b> Método</a>
+      <a href="#etapas"><b>02</b> Protocolos</a>
+      <a href="#etapas"><b>03</b> Consulta</a>
+    </nav>
+
+    <div class="titulo">
+      <p class="rotulo">Emagrecimento com método</p>
+      <h1>O resultado que você vê <br>começa antes de você entrar.</h1>
+      <p>Protocolos personalizados de emagrecimento, estética corporal e facial, com acompanhamento de perto.</p>
+      <a class="contorno" href="https://wa.me/550000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o.">Agendar avaliação</a>
+    </div>
+
+    <div class="etapas" id="etapas">
+      <div class="etapa">
+        <b>01</b>
+        <div>
+          <h3>Avaliação</h3>
+          <p>Leitura do seu ponto de partida, sem estimativa: medidas, rotina e histórico.</p>
+        </div>
+      </div>
+      <div class="etapa">
+        <b>02</b>
+        <div>
+          <h3>Protocolo</h3>
+          <p>Sequência montada para o seu caso, com sessões e intervalo definidos.</p>
+        </div>
+      </div>
+      <div class="etapa">
+        <b>03</b>
+        <div>
+          <h3>Acompanhamento</h3>
+          <p>Ajuste a cada retorno, para o resultado se sustentar depois da alta.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dir">
+    <img src="img/estudo-b.jpg" width="1200" height="1800" alt="Atleta em treino de força, alto contraste">
+    <div class="vinheta"></div>
+    <div class="credito">Estudo de direção visual · imagem ilustrativa</div>
+  </div>
+</div>
+
+<footer class="rodape">
+  <span>Núcleo Vértice · Av. das Palmeiras, 1860</span>
+  <span>(00) 00000-0000</span>
+  <span class="aviso">Estudo de direção visual — marca fictícia, feita para demonstrar a linha editorial.</span>
+</footer>
+
+</body>
+</html>

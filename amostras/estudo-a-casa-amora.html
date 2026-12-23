@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Amora — Estética &amp; cuidado</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Casa Amora. Estética e cuidado com tempo, textura e silêncio.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#F7F4EE;
+  --papel-2:#EFEAE1;
+  --tinta:#2A2622;
+  --suave:#7A736A;
+  --linha:#DDD5C8;
+  --musgo:#2C4438;
+  --dourado:#B08D57;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--papel);color:var(--tinta);
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400}
+
+/* ── topo: marca centralizada entre duas linhas finas ── */
+.topo{padding:0}
+.topo .linha{height:1px;background:var(--linha)}
+.topo .centro{display:flex;flex-direction:column;align-items:center;padding:26px 24px 24px;gap:6px}
+.topo .marca{
+  font-family:'Cormorant Garamond',Georgia,serif;font-size:1.55rem;font-weight:400;
+  letter-spacing:.28em;text-transform:uppercase;
+}
+.topo .sub{font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--suave)}
+.topo nav{display:flex;gap:22px;margin-top:10px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--suave)}
+.topo nav a:hover{color:var(--musgo)}
+
+/* ── dobra: foto full-bleed + título centralizado abaixo ── */
+.dobra{position:relative;width:100%;height:min(74vh,620px);overflow:hidden;background:var(--papel-2)}
+.dobra img{width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.dobra .vinheta{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(42,38,34,.18) 0%,rgba(42,38,34,.02) 45%,rgba(42,38,34,.30) 100%);
+}
+.dobra .credito{position:absolute;left:0;right:0;bottom:0;padding:10px 18px;font-size:.58rem;letter-spacing:.06em;color:rgba(255,255,255,.72)}
+
+.abra{max-width:620px;margin:0 auto;padding:56px 24px 0;text-align:center}
+.abra .sobrescrito{font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dourado);margin-bottom:22px}
+.abra h1{
+  font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;
+  font-size:clamp(2.2rem,6.4vw,3.5rem);line-height:1.06;letter-spacing:-.01em;
+  color:var(--tinta);margin-bottom:22px;
+}
+.abra h1 em{font-style:italic;color:var(--musgo)}
+.abra p{color:var(--suave);font-size:1rem;margin-bottom:30px}
+.abra .link{
+  display:inline-block;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--musgo);padding-bottom:6px;border-bottom:1px solid var(--musgo);
+  transition:opacity .2s;
+}
+.abra .link:hover{opacity:.62}
+
+/* ── ritmo editorial ── */
+.bloco{padding:86px 0;border-top:1px solid var(--linha);margin-top:70px}
+.bloco .rotulo{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--dourado);margin-bottom:18px}
+.bloco h2{
+  font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;
+  font-size:clamp(1.7rem,4.4vw,2.5rem);line-height:1.14;letter-spacing:-.01em;
+  max-width:20ch;margin-bottom:16px;
+}
+.bloco p{color:var(--suave);max-width:52ch}
+.ritmo{display:grid;gap:0;margin-top:38px;border-top:1px solid var(--linha)}
+.ritmo .item{display:grid;grid-template-columns:34px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--linha)}
+.ritmo .item b{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;color:var(--dourado);font-size:1.2rem}
+.ritmo .item h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:1.28rem;margin-bottom:4px}
+.ritmo .item p{font-size:.94rem;color:var(--suave)}
+
+/* ── assinatura ── */
+.assinatura{padding:0 0 90px}
+.assinatura .quadro{background:var(--papel-2);padding:56px 24px;text-align:center;max-width:620px;margin:0 auto}
+.assinatura .quadro h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.16;margin-bottom:16px}
+.assinatura .quadro p{color:var(--suave);font-size:.96rem;margin-bottom:26px}
+
+footer{border-top:1px solid var(--linha);padding:32px 0 46px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+footer .linha-rodape{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer a{color:var(--tinta)}
+.aviso{margin-top:22px;font-size:.62rem;letter-spacing:.08em;text-transform:none;opacity:.75}
+
+@media(min-width:820px){
+  .dobra{height:min(80vh,760px)}
+  .abra{padding-top:64px}
+  .ritmo .item{grid-template-columns:44px 1fr;gap:22px;padding:24px 0}
+  footer{padding-bottom:60px}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="linha"></div>
+  <div class="centro">
+    <span class="marca">Casa Amora</span>
+    <span class="sub">Estética &amp; cuidado</span>
+    <nav aria-label="Seções">
+      <a href="#ritmo">O ritmo</a>
+      <a href="#assinatura">Reservar</a>
+    </nav>
+  </div>
+  <div class="linha"></div>
+</header>
+
+<main>
+
+  <section class="dobra">
+    <img src="img/estudo-a.jpg" width="1600" height="1067" alt="Textura quente, mãos e toalha — ambiente de cuidado">
+    <div class="vinheta"></div>
+    <div class="credito">Estudo de direção visual · imagem ilustrativa</div>
+  </section>
+
+  <section class="abra">
+    <p class="sobrescrito">Desde 2019</p>
+    <h1>Cuidar de você por inteiro, <em>com calma</em> e acolhimento.</h1>
+    <p>Massagem relaxante, drenagem linfática e limpeza de pele, em um ritmo que respeita o seu tempo.</p>
+    <a class="link" href="https://wa.me/550000000000?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20um%20hor%C3%A1rio.">Reservar horário →</a>
+  </section>
+
+  <section class="bloco" id="ritmo">
+    <div class="wrap">
+      <p class="rotulo">O ritmo</p>
+      <h2>Três encontros, um cuidado que continua.</h2>
+      <p>Nada acontece por acaso no atendimento — e é exatamente por isso que ele começa antes de você deitar.</p>
+
+      <div class="ritmo">
+        <div class="item">
+          <b>01</b>
+          <div>
+            <h3>Respirar</h3>
+            <p>O tempo é seu. A sala, o som e a luz trabalham para que o corpo entenda que pode baixar a guarda.</p>
+          </div>
+        </div>
+        <div class="item">
+          <b>02</b>
+          <div>
+            <h3>Toque</h3>
+            <p>Mãos firmes e generosas, em sequência pensada para aliviar onde a tensão costuma se esconder.</p>
+          </div>
+        </div>
+        <div class="item">
+          <b>03</b>
+          <div>
+            <h3>Pausa</h3>
+            <p>Saímos em silêncio. A sensação de leveza continua por dias depois de você vestir o casaco.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="assinatura" id="assinatura">
+    <div class="quadro">
+      <h2>Quando o corpo pede uma pausa, a Casa Amora é o seu lugar.</h2>
+      <p>Agende pelo WhatsApp e conte o que está sentindo.</p>
+      <a class="link" href="https://wa.me/550000000000?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20um%20hor%C3%A1rio.">Reservar horário →</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap linha-rodape">
+    <span>Casa Amora · Rua das Acácias, 197</span>
+    <span><a href="tel:+550000000000">(00) 00000-0000</a></span>
+  </div>
+  <div class="wrap aviso">Estudo de direção visual — marca fictícia, feita para demonstrar a linha editorial.</div>
+</footer>
+
+</body>
+</html>
